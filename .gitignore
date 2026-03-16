@@ -1,2 +1,5 @@
-
-.zmk/
+zephyr/
+zmk/
+modules/
+boards/
+build/
